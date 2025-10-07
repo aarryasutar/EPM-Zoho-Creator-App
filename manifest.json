@@ -1,0 +1,10 @@
+{
+    "name": "Employee Leave Dashboard",
+    "description": "Interactive UI dashboard for employee leave management",
+    "version": "1.0",
+    "author": "Your Name",
+    "homepage": "https://yourdomain.com",
+    "type": "widget",
+    "main": "index.html"
+  }
+  

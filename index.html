@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Employee Leave Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Employee Leave Dashboard</h2>
+
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search by name..." />
+        <select id="deptFilter">
+          <option value="">All Departments</option>
+        </select>
+        <button id="newRequestBtn">+ New Leave Request</button>
+      </div>
+
+      <table id="employeeTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Leave Balance</th>
+            <th>Leaves Taken (This Month)</th>
+          </tr>
+        </thead>
+        <tbody id="employeeList"></tbody>
+      </table>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
